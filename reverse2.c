@@ -1,0 +1,35 @@
+//Write a C program to reverse the elements of a one-dimensional array.	Arrays, Swapping, Two-pointer technique
+
+#include <stdio.h>
+
+int main()
+{
+    int a[100], n, i, temp;
+
+    printf("Enter the number of elements: ");
+    scanf("%d", &n);
+
+    printf("Enter %d elements:\n", n);
+
+    for(i = 0; i < n; i++)
+    {
+        scanf("%d", &a[i]);
+    }
+
+    // Reverse the array
+    for(i = 0; i < n/2; i++)
+    {
+        temp = a[i];
+        a[i] = a[n-i-1];
+        a[n-i-1] = temp;
+    }
+
+    // Display reversed array
+printf("reversed array:\n");
+    for(i = 0; i < n; i++)
+    {
+        printf("%d ", a[i]);
+    }
+
+    return 0;
+}
